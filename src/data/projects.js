@@ -42,7 +42,7 @@ export const projects = [
     description:
       'A modern, interactive app for tracking and managing personal expenses.',
     technologies: ['React', 'Tailwind CSS', 'Node.js', 'MongoDB'],
-    liveUrl: null, // not deployed yet; hide the "Live" button when null
+    liveUrl:'https://personal-finance01-zeta.vercel.app/', // not deployed yet; hide the "Live" button when null
     media: { image: personalExpense, video: personalExpense1, poster: null },
   },
 ];
