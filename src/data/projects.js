@@ -32,21 +32,10 @@ export const projects = [
     liveUrl: 'https://playroom-peach.vercel.app/',
     media: { image: playroom, video: playroom1, poster: null },
   },
+ 
   {
     id: 'project-03',
     number: '03',
-    name: 'Clothing Store',
-    category: 'Web Development',
-    tag: 'College Project',
-    description:
-      'A modern, interactive storefront experience for a clothing brand.',
-    technologies: ['React', 'Tailwind CSS', 'JavaScript'],
-    liveUrl: 'https://clothing-brand-gray.vercel.app/#shop',
-    media: { image: clothingbrand, video: clothingbrand1, poster: null },
-  },
-  {
-    id: 'project-04',
-    number: '04',
     name: 'Personal Expense Tracker',
     category: 'Full-Stack Development',
     tag: 'College Project',
