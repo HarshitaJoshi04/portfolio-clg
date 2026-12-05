@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { Download } from 'lucide-react'
+import { FileText } from 'lucide-react'
 import { aboutContent } from '../data/about.js'
 import { initAboutMotion } from '../animations/phase5Motion.js'
 
@@ -73,13 +73,12 @@ export default function AboutSection() {
             <a
               className="about-resume interactive"
               href={aboutContent.resumeUrl}
-              download
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="view"
               data-sound-click
             >
-              <Download size={15} strokeWidth={1.7} />
+              <FileText size={15} strokeWidth={1.7} />
               <span>Resume</span>
             </a>
           </div>

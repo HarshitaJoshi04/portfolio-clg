@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from "react";
-import { ArrowDownRight, ArrowUpRight, Download } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, FileText } from "lucide-react";
 import MagneticButton from "../components/MagneticButton.jsx";
+import { aboutContent } from "../data/about.js";
 import { initHeroMotion } from "../animations/heroMotion.js";
 
 export default function Hero() {
@@ -75,13 +76,12 @@ export default function Hero() {
 
           <a
             className="hero-resume interactive"
-            href="/resume.pdf"
-            download
+            href={aboutContent.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
             data-sound-click
           >
-            <Download size={12} strokeWidth={1.7} />
+            <FileText size={12} strokeWidth={1.7} />
             Resume
           </a>
 

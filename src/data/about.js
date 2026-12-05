@@ -1,4 +1,5 @@
 // Editable About Me & Working Approach content.
+import resumePdf from '../assets/resume.pdf'
 
 export const aboutContent = {
   kicker: 'ABOUT',
@@ -51,5 +52,5 @@ export const aboutContent = {
         'I like using AI and automation where they genuinely save time or make an experience better.',
     },
   ],
-  resumeUrl: '/resume.pdf',
+  resumeUrl: resumePdf,
 }

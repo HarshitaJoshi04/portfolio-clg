@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, Download, Menu, X } from 'lucide-react'
+import { ArrowUpRight, FileText, Menu, X } from 'lucide-react'
 import { gsap } from 'gsap'
 import SoundToggle from './SoundToggle.jsx'
+import { aboutContent } from '../data/about.js'
 
 const navItems = [
+  { label: 'Home', href: '#top' },
   { label: 'About', href: '#about' },
   { label: 'Work', href: '#work' },
   { label: 'Achievements', href: '#achievements' },
@@ -56,8 +58,8 @@ export default function Navbar() {
       </nav>
       <div className="header-actions">
         <SoundToggle />
-        <a className="nav-resume interactive" href="/resume.pdf" download target="_blank" rel="noopener noreferrer" data-sound-click>
-          <Download size={13} strokeWidth={1.7} />
+        <a className="nav-resume interactive" href={aboutContent.resumeUrl} target="_blank" rel="noopener noreferrer" data-sound-click>
+          <FileText size={13} strokeWidth={1.7} />
           <span>Resume</span>
         </a>
         <a className="availability interactive" href="mailto:harshitajoshi0409@gmail.com"><span className="availability-dot" />Open to internships</a>
